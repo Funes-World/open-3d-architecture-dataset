@@ -3,6 +3,8 @@
 Official companion repository for the **FUNES Open 3D Architecture Dataset** — **10,594 high-resolution photographs across 20 diverse buildings in 6 countries (~75 GB)** captured between June 2024 and March 2025 in **under 1 hour (`< 1 hour`)** per scene, shipped with **COLMAP Structure-from-Motion (SfM) camera poses** and **reference OBJ and PLY meshes** for **3D Gaussian Splatting**, **NeRF**, and architectural photogrammetry research.
 
 - **Dataset Page**: <https://funes.world/datasets/open-3d-architecture>
+- **Zenodo DOI**: <https://doi.org/10.5281/zenodo.24435910> (Concept DOI: <https://doi.org/10.5281/zenodo.24435909>)
+- **Hugging Face Dataset Card**: <https://huggingface.co/datasets/FUNESWORLD/open-3d-architecture-dataset>
 - **Download Repository (Google Drive, ~75 GB)**: <https://drive.google.com/drive/folders/1YGBLjINI2JPrpAE3iCDpxER6agJtC6lq?usp=sharing>
 - **Per-Scene Capture Specifications (`dataset specs.pdf`)**: <https://drive.google.com/file/d/1tIjiUCfo8zjfxF1pP3wNN9GsU8Cf1d-X/view>
 - **License**: [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (Non-Commercial Research & Education)
@@ -109,10 +111,13 @@ FUNES.WORLD also publishes four public real-time WebGL2 and WebGPU browser-rende
   year         = {2026},
   publisher    = {FUNES.WORLD},
   version      = {1.0},
+  doi          = {10.5281/zenodo.24435910},
   url          = {https://funes.world/datasets/open-3d-architecture},
   note         = {License: CC BY-NC 4.0; Repository: https://drive.google.com/drive/folders/1YGBLjINI2JPrpAE3iCDpxER6agJtC6lq?usp=sharing}
 }
 ```
+
+**APA**: FUNES.WORLD Research Team. (2026). *FUNES Open 3D Architecture Dataset* (Version 1.0) [Data set]. FUNES.WORLD. <https://doi.org/10.5281/zenodo.24435910> Official repository: <https://drive.google.com/drive/folders/1YGBLjINI2JPrpAE3iCDpxER6agJtC6lq?usp=sharing>
 
 ## License
 
