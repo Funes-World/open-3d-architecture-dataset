@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+title: "FUNES Open 3D Architecture Dataset"
+message: "If you use this dataset or companion preprocessing scripts in academic work, please cite it using the metadata below."
+type: dataset
+version: "1.1"
+date-released: "2026-11-27"
+doi: "10.5281/zenodo.24435910"
+license: "CC-BY-NC-4.0"
+url: "https://funes.world/datasets/open-3d-architecture"
+repository-code: "https://github.com/Funes-World/open-3d-architecture-dataset"
+repository-artifact: "https://huggingface.co/datasets/FUNESWORLD/open-3d-architecture-dataset"
+abstract: >-
+  An open multi-view architectural photogrammetry dataset containing 10,594
+  high-resolution RGB photographs across 20 diverse historic and modern
+  structures in 6 countries (73.60 GB raw archives plus 12.58 GB ready-to-train
+  1600px PINHOLE benchmark packs with deterministic llffhold=8 train/test splits
+  in v1.1), captured within under 1 hour per structure and paired with COLMAP
+  Structure-from-Motion sparse poses, reference photogrammetric OBJ and PLY
+  triangle meshes, and reproducible pycolmap preprocessing tooling under CC BY-NC 4.0.
+keywords:
+  - "3D Gaussian Splatting"
+  - "NeRF"
+  - "Multi-View Stereo"
+  - "COLMAP"
+  - "Structure from Motion"
+  - "Cultural Heritage"
+  - "Photogrammetry Dataset"
+  - "3D Architecture"
+authors:
+  # When named individual creators and ORCIDs are finalized, prepend entries formatted as:
+  # - family-names: "Lastname"
+  #   given-names: "Firstname"
+  #   orcid: "https://orcid.org/0000-0000-0000-0000"
+  #   affiliation: "FUNES.WORLD"
+  - name: "FUNES.WORLD Research Team"
+    website: "https://funes.world"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24435909"
+    description: "Zenodo Concept DOI (all versions)"
+  - type: url
+    value: "https://huggingface.co/datasets/FUNESWORLD/open-3d-architecture-dataset"
+    description: "Primary Hugging Face dataset repository"
+  - type: url
+    value: "https://www.wikidata.org/wiki/Q142281052"
+    description: "Wikidata dataset entity"

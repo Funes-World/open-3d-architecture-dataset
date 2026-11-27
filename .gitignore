@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+open-3d-architecture/
+pinhole_fullres/
+output/
