@@ -4,7 +4,7 @@ message: "If you use this dataset or companion preprocessing scripts in academic
 type: dataset
 version: "1.1"
 date-released: "2026-11-27"
-doi: "10.5281/zenodo.24435910"
+doi: "10.5281/zenodo.24588582"
 license: "CC-BY-NC-4.0"
 url: "https://funes.world/datasets/open-3d-architecture"
 repository-code: "https://github.com/Funes-World/open-3d-architecture-dataset"

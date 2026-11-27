@@ -5,7 +5,7 @@ Official companion repository for the **FUNES Open 3D Architecture Dataset** —
 - **Dataset Page**: <https://funes.world/datasets/open-3d-architecture>
 - **Primary Download Repository (Hugging Face)**: <https://huggingface.co/datasets/FUNESWORLD/open-3d-architecture-dataset>
 - **Secondary Mirror (Google Drive, Raw ~75 GB)**: <https://drive.google.com/drive/folders/1YGBLjINI2JPrpAE3iCDpxER6agJtC6lq?usp=sharing>
-- **Zenodo DOI**: <https://doi.org/10.5281/zenodo.24435910> (Concept DOI: <https://doi.org/10.5281/zenodo.24435909>)
+- **Zenodo DOI (v1.1)**: <https://doi.org/10.5281/zenodo.24588582> (Concept DOI: <https://doi.org/10.5281/zenodo.24435909>; v1.0: <https://doi.org/10.5281/zenodo.24435910>)
 - **Wikidata**: <https://www.wikidata.org/wiki/Q142281052>
 - **Technical Specification (PDF)**: <https://funes.world/files/reports/open-3d-architecture-technical-spec-v1.pdf>
 - **Per-Scene Capture Sheet (`dataset_specs.pdf`)**: <https://huggingface.co/datasets/FUNESWORLD/open-3d-architecture-dataset/resolve/main/docs/dataset_specs.pdf> ([Google Drive Mirror](https://drive.google.com/file/d/1tIjiUCfo8zjfxF1pP3wNN9GsU8Cf1d-X/view))
@@ -148,13 +148,13 @@ FUNES.WORLD also publishes four public real-time WebGL2 and WebGPU browser-rende
   year         = {2026},
   publisher    = {FUNES.WORLD},
   version      = {1.1},
-  doi          = {10.5281/zenodo.24435910},
+  doi          = {10.5281/zenodo.24588582},
   url          = {https://funes.world/datasets/open-3d-architecture},
   note         = {License: CC BY-NC 4.0; Concept DOI: https://doi.org/10.5281/zenodo.24435909; Repository: https://huggingface.co/datasets/FUNESWORLD/open-3d-architecture-dataset}
 }
 ```
 
-**APA**: FUNES.WORLD Research Team. (2026). *FUNES Open 3D Architecture Dataset* (Version 1.1) [Data set]. FUNES.WORLD. <https://doi.org/10.5281/zenodo.24435910> (Concept DOI: <https://doi.org/10.5281/zenodo.24435909>) Official repository: <https://huggingface.co/datasets/FUNESWORLD/open-3d-architecture-dataset> (Mirror: <https://drive.google.com/drive/folders/1YGBLjINI2JPrpAE3iCDpxER6agJtC6lq?usp=sharing>)
+**APA**: FUNES.WORLD Research Team. (2026). *FUNES Open 3D Architecture Dataset* (Version 1.1) [Data set]. FUNES.WORLD. <https://doi.org/10.5281/zenodo.24588582> (Concept DOI: <https://doi.org/10.5281/zenodo.24435909>) Official repository: <https://huggingface.co/datasets/FUNESWORLD/open-3d-architecture-dataset> (Mirror: <https://drive.google.com/drive/folders/1YGBLjINI2JPrpAE3iCDpxER6agJtC6lq?usp=sharing>)
 
 ## License
 
